@@ -35,14 +35,14 @@ const Main: React.FC<MainProps> = ({ data }) => {
             }}
             >
         <picture>
-          {/* <source srcSet={mainbanmob.src} media="(max-width: 399px)" /> */}
+          <source srcSet={mainbannernymob.src} media="(max-width: 399px)" />
           {/* <source srcSet={springbanner.src} media="(max-width: 399px)" /> */}
           {/* <source srcSet={'https://storage.yandexcloud.net/pitcher-photos/for%20shop/fall_2026/mainspringmobss.jpeg'} media="(max-width: 399px)" /> */}
           {/* <source srcSet={fallbanners.src} media="(max-width: 399px)" /> */}
           
           <Image
             // src={'https://storage.yandexcloud.net/pitcher-photos/for%20shop/fall_2026/mainspringbig.jpeg'}
-            src={fallbanner.src}
+            src={mainbannerny.src}
             priority
             alt="main banner"
             className={styles.main__banner}
