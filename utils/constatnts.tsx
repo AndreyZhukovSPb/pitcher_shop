@@ -6,6 +6,7 @@ const baseURL = 'https://shop.pitcherbar.ru/api/'
 const mainWebUrl = 'https://shop.pitcherbar.ru'
 // const mainWebUrl = 'https://pitcherbarone.ru'
 const showTime = false
+const NYTime = true
 const promoTime = true
 
 // const baseURL =
@@ -69,5 +70,6 @@ export {
   freeDeliveryAmount,
   showTime,
   promoTime,
+  NYTime
   // dataBaseError
 }

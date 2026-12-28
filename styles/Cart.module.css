@@ -489,6 +489,10 @@
   color: #e72e34;
 }
 
+.cart__NYTimeText {
+  margin: 0 0 6px 0;
+}
+
 @media (width > 1023px) {
   .cart__promoData {
     width: 80%;
