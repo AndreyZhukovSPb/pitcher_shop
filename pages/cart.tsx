@@ -12,7 +12,7 @@ import { discountedOrder } from "../utils/discountedOrder";
 import { useRouter } from "next/router";
 import { postOrder, checkOrder, checkPromo } from "../utils/api";
 import { useMediaQuery } from "react-responsive";
-import { regOrderError, paymentFailed, paymentCheckError, paymentChecking, freeDeliveryAmount, showTime, promoTime } from "../utils/constatnts";
+import { regOrderError, paymentFailed, paymentCheckError, paymentChecking, freeDeliveryAmount, showTime, promoTime, NYTime} from "../utils/constatnts";
 
 // import useCheckStorage from '../utils/checkStorage'
 
@@ -382,6 +382,19 @@ const checkPromoCode = async (value: string) => {
           <p className={`${styles.cart__showTimeText} ${styles.cart__subTitle}`}>
             Цены на товары указаны уже за вычетом скидок
           </p>  
+        )}
+        {NYTime && (
+          <>
+          <p className={`${styles.cart__showTimeText} ${styles.cart__subTitle} ${styles.cart__NYTimeText}`}>
+            Доставка в праздники:
+          </p>
+          <p className={`${styles.cart__showTimeText} ${styles.cart__subTitle} ${styles.cart__NYTimeText}`}>
+            - заказы от 29.12-03.01 отправим 4 января
+          </p>  
+          <p className={`${styles.cart__showTimeText} ${styles.cart__subTitle} ${styles.cart__NYTimeText}`}>
+            - забрать заказ из кофейни можно в любой день кроме 1 января
+          </p>  
+          </>
         )}
         {/* {orderData.length === 0 && (
           <p className={styles.cart__subTitle}>Ваша корзина пуста</p>
